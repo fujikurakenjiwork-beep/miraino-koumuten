@@ -79,6 +79,9 @@
       <svg viewBox="30 110 560 390">
         <path class="wash" d="M150 420V250l150-118 150 118v170z" fill="#2f6b6a" fill-opacity=".07"/>
         <path class="wash" d="M330 420V330h60v90z" fill="#a5583a" fill-opacity=".12"/>
+        <!-- 線を引き終えると、家の形の中に写真が浮かぶ（写真はイメージ：Unsplash / Se. Tsuchiya） -->
+        <defs><clipPath id="house-clip"><path d="M150 420V250l150-118 150 118v170z"/></clipPath></defs>
+        <image class="photo" href="https://images.unsplash.com/photo-1636680463293-7d7a81e24799?auto=format&amp;fit=crop&amp;w=900&amp;q=70" x="150" y="132" width="300" height="288" preserveAspectRatio="xMidYMid slice" clip-path="url(#house-clip)"/>
         <!-- 地面・基礎 -->
         <path class="ln" style="--d:0" d="M40 420h520"/>
         <path class="ln ln--thin" style="--d:200" d="M70 438h460"/>
@@ -90,11 +93,11 @@
         <!-- 煙突 -->
         <path class="ln" style="--d:800" d="M380 192v-48h28v70"/>
         <!-- 窓 -->
-        <path class="ln" style="--d:900" d="M190 290h80v60h-80zM230 290v60M190 320h80"/>
-        <path class="ln" style="--d:1000" d="M276 214a24 24 0 1 0 48 0a24 24 0 1 0-48 0M300 190v48M276 214h48"/>
+        <path class="ln ln--inner" style="--d:900" d="M190 290h80v60h-80zM230 290v60M190 320h80"/>
+        <path class="ln ln--inner" style="--d:1000" d="M276 214a24 24 0 1 0 48 0a24 24 0 1 0-48 0M300 190v48M276 214h48"/>
         <!-- 玄関（赤茶） -->
-        <path class="ln ln--clay" style="--d:1100" d="M330 420V330h60v90"/>
-        <path class="ln ln--clay ln--thin" style="--d:1250" d="M378 378v6"/>
+        <path class="ln ln--clay ln--inner" style="--d:1100" d="M330 420V330h60v90"/>
+        <path class="ln ln--clay ln--thin ln--inner" style="--d:1250" d="M378 378v6"/>
         <!-- 木 -->
         <path class="ln" style="--d:1200" d="M520 420v-70"/>
         <path class="ln" style="--d:1300" d="M520 350c-34 0-40-60 0-80c40 20 34 80 0 80z"/>
@@ -122,6 +125,11 @@
       <p class="lead reveal mt-s">朝はだれが一番に起きるのか。洗濯物はどこに干すのか。週末はどう過ごすのか。私たちは間取りの話より先に、ご家族の一日の話をうかがいます。その話を一本ずつ線にして、図面にして、現場で形にする。描く人と建てる人が同じ会社にいるから、思い描いた暮らしが途中でずれません。</p>
     </div>
   </div>
+  <!-- 描く → 建てる を2枚の写真で（写真はイメージ） -->
+  <div class="inner duo stagger">
+    <figure class="duo__a" style="--i:0"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&amp;fit=crop&amp;w=1000&amp;q=70" alt="図面に線を引く手元" width="1000" height="667" loading="lazy" decoding="async"></div><figcaption lang="en">Draw</figcaption></figure>
+    <figure class="duo__b" style="--i:1"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1785585508606-36e0b82f4887?auto=format&amp;fit=crop&amp;w=1000&amp;q=70" alt="木造住宅の骨組み" width="1000" height="667" loading="lazy" decoding="async"></div><figcaption lang="en">Build</figcaption></figure>
+  </div>
 </section>
 
 <!-- 4. 住まいづくり：見出しは「サービス名」ではなく「暮らしのシーン」 -->
@@ -137,37 +145,37 @@
     </div>
     <div class="grid stagger">
       <a class="scene" href="service.html#new" style="--i:0">
-        <div class="img img--mask"><img src="assets/img/scene-family.svg" alt="家と、点線で描かれた増築部分の線画" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1763312223638-5fb9f05ce4c0?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="瓦屋根と植栽のある木造二階建ての家" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">注文住宅・増築</p>
         <h3>家族がひとり、増えたとき。</h3>
         <p>子ども部屋が必要になった、親と暮らすことになった。これからの10年、20年を見すえて間取りを描きます。</p>
       </a>
       <a class="scene" href="service.html#water" style="--i:1">
-        <div class="img img--mask"><img src="assets/img/scene-kitchen.svg" alt="ペンダントライトのあるキッチンの線画" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1771888703722-ee7ad9143a67?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="明るい木のキッチン" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">キッチン・水まわり</p>
         <h3>台所に立つ時間が、長くなったとき。</h3>
         <p>動線、収納、手元の明るさ。毎日立つ場所だから、使う人の背丈と癖に合わせて整えます。</p>
       </a>
       <a class="scene" href="service.html#barrierfree" style="--i:2">
-        <div class="img img--mask"><img src="assets/img/scene-stairs.svg" alt="手すりの付いた階段の線画" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1771354959667-96360bf59eab?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="手すりのある階段と玄関ホール" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">バリアフリー</p>
         <h3>階段が、少しこわくなってきたとき。</h3>
         <p>手すり一本、段差ひとつから。介護保険の住宅改修のご相談にも対応します。</p>
       </a>
       <a class="scene" href="service.html#insulation" style="--i:0">
-        <div class="img img--mask"><img src="assets/img/scene-window.svg" alt="二重窓から光が差し込む床の線画" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1764445274425-f6bcdd84bbd4?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="障子越しの光が床に差し込む和室" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">断熱・窓</p>
         <h3>冬の朝、床の冷たさが気になったとき。</h3>
         <p>窓の交換や床下・天井の断熱で、暖房に頼りすぎない家に。補助金の活用もご案内します。</p>
       </a>
       <a class="scene" href="service.html#renovation" style="--i:1">
-        <div class="img img--mask"><img src="assets/img/scene-renovation.svg" alt="瓦屋根の家に耐震補強の筋交いを描いた線画" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1767520046028-ea9290769c28?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="瓦屋根の日本家屋" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">リノベーション・耐震</p>
         <h3>親から受け継いだ家を、もう一度。</h3>
         <p>柱や梁を活かしながら、今の暮らしと今の耐震基準に合わせて生まれ変わらせます。</p>
       </a>
       <a class="scene" href="service.html#exterior" style="--i:2">
-        <div class="img img--mask"><img src="assets/img/scene-exterior.svg" alt="足場の掛かった家と外壁の色見本の線画" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1763665814538-8ba04597286c?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="屋根工事の様子" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">外壁・屋根</p>
         <h3>外壁の色あせが、目に入りはじめたとき。</h3>
         <p>塗り替えの前に、まず点検から。雨もりの芽を早めに見つけて、家の寿命を延ばします。</p>
@@ -176,8 +184,8 @@
   </div>
 </section>
 
-<!-- フルブリード：街並み。上下はページ地へフェード -->
-<div class="bleed bleed--to-dark" aria-hidden="true"><img class="js-parallax" src="assets/img/town.svg" alt="" width="1600" height="500" loading="lazy"></div>
+<!-- フルブリード：障子のある和室（写真はイメージ）。上はページ地へ、下は濃色へ溶かす -->
+<div class="bleed bleed--to-dark" aria-hidden="true"><img class="js-parallax" src="https://images.unsplash.com/photo-1764445274424-47bbc216073b?auto=format&amp;fit=crop&amp;w=2000&amp;q=70" alt="" width="2000" height="1333" loading="lazy" decoding="async"></div>
 
 <!-- 5. 数字：出典を添える -->
 <section class="section-dark" id="numbers">
@@ -205,24 +213,48 @@
         <p class="h-sub reveal">ご家族と描いた、住まいの記録。</p>
       </div>
       <a class="link-more reveal" href="works.html">施工事例をすべて見る</a>
+      <p class="photo-note reveal" style="width:100%;text-align:right">※事例・写真はイメージです（要差替）</p>
     </div>
     <!-- 要差替：施工事例は架空のサンプル。実案件の写真と内容に置き換える -->
     <div class="grid stagger">
       <a class="scene" href="works.html" style="--i:0">
-        <div class="img img--mask"><img src="assets/img/scene-family.svg" alt="" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1721932423849-e9033192b190?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="庭に面した大きな窓のあるリビング（イメージ）" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">新築｜○○市 S様邸</p>
         <h3>庭の見えるリビングで、三世代が集まる家</h3>
       </a>
       <a class="scene" href="works.html" style="--i:1">
-        <div class="img img--mask"><img src="assets/img/scene-kitchen.svg" alt="" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1788217158679-5f7a52049ecc?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="木目のアイランドキッチン（イメージ）" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">リフォーム｜○○市 K様邸</p>
         <h3>壁付けからアイランドへ。会話が増えた台所</h3>
       </a>
       <a class="scene" href="works.html" style="--i:2">
-        <div class="img img--mask"><img src="assets/img/scene-renovation.svg" alt="" width="400" height="300" loading="lazy"></div>
+        <div class="img img--mask"><img src="https://images.unsplash.com/photo-1773660111368-1f87eb7cd483?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="梁を見せた木の居間（イメージ）" width="900" height="600" loading="lazy" decoding="async"></div>
         <p class="tag">リノベーション｜○○町 T様邸</p>
         <h3>築45年の実家を、耐震補強して二人の住まいに</h3>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- 6.5 暮らしの断片：写真を散りばめたギャラリー（写真はすべてイメージ：Unsplash） -->
+<section id="gallery" class="gallery-sec">
+  <div class="inner">
+    <div class="sec-head">
+      <div>
+        <p class="kicker reveal">SCENES</p>
+        <h2 class="h2 reveal" lang="en">Pieces of home.</h2>
+        <p class="h-sub reveal">木の手ざわり、障子の光、台所のにおい。</p>
+      </div>
+      <p class="photo-note reveal">※掲載写真はイメージです</p>
+    </div>
+    <div class="gallery stagger">
+      <figure class="gallery__item gallery__item--g1" style="--i:0"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1764445274404-f2e14fd3f20c?auto=format&amp;fit=crop&amp;w=1200&amp;q=70" alt="木の柱と障子の和室" width="1200" height="800" loading="lazy" decoding="async"></div></figure>
+      <figure class="gallery__item gallery__item--g2" style="--i:1"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1769736438943-3c57cbd02c22?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="光の入る白いリビング" width="900" height="600" loading="lazy" decoding="async"></div></figure>
+      <figure class="gallery__item gallery__item--g3" style="--i:2"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1659930087003-2d64e33181f7?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="木材に墨付けをする職人の手" width="900" height="600" loading="lazy" decoding="async"></div></figure>
+      <figure class="gallery__item gallery__item--g4" style="--i:0"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1761656630581-69a58e4e1c09?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="木の扉のキッチン" width="900" height="600" loading="lazy" decoding="async"></div></figure>
+      <figure class="gallery__item gallery__item--g5" style="--i:1"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1768666197944-599ea736a4f7?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="畳に低いテーブルを置いた和室" width="900" height="600" loading="lazy" decoding="async"></div></figure>
+      <figure class="gallery__item gallery__item--g6" style="--i:2"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1781344334947-60c704bafd51?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="木の壁の浴室" width="900" height="600" loading="lazy" decoding="async"></div></figure>
+      <figure class="gallery__item gallery__item--g7" style="--i:0"><div class="img img--mask"><img src="https://images.unsplash.com/photo-1788296817269-8df0458ab799?auto=format&amp;fit=crop&amp;w=900&amp;q=70" alt="作業台と大工道具" width="900" height="600" loading="lazy" decoding="async"></div></figure>
     </div>
   </div>
 </section>
@@ -232,7 +264,7 @@
 <!-- 7. 人の声 -->
 <section id="story">
   <div class="inner split">
-    <div class="img img--mask reveal" style="aspect-ratio:1"><img src="assets/img/craft-tools.svg" alt="墨つぼと鉋（かんな）の線画" width="400" height="400" loading="lazy"></div>
+    <div class="img img--mask reveal" style="aspect-ratio:1"><img src="https://images.unsplash.com/photo-1779031242515-205111711b23?auto=format&amp;fit=crop&amp;w=1000&amp;q=70" alt="木材に向かう職人の手元" width="1000" height="1000" loading="lazy" decoding="async"></div>
     <div>
       <p class="kicker reveal">PEOPLE</p>
       <h2 class="h2 reveal" lang="en">Hands that remember.</h2>
@@ -299,7 +331,7 @@
       <a href="contact.html#privacy">個人情報の取り扱い</a>
     </nav>
   </div>
-  <div class="copy"><span>© 中村建設</span><span lang="en">From a line, a home.</span></div>
+  <div class="copy"><span>© 中村建設</span><span>掲載写真はイメージです（Unsplash）</span></div>
 </footer>
 
 <div class="cta-fixed">
