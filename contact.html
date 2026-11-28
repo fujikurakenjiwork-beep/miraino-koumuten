@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 要差替：仮データの間は検索結果に出さない。実データに差し替えたらこの行を削除 -->
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<title>ご相談・お問い合わせ | 中村建設</title>
+<meta name="description" content="中村建設へのご相談・お問い合わせ。新築・リフォーム・修理のご相談、現地調査、お見積りは無料です。お電話またはフォームからお気軽にどうぞ。">
+<!-- 独自ドメインに移すときは canonical を差し替える -->
+<link rel="canonical" href="https://fujikurakenjiwork-beep.github.io/nakamura-kensetsu/contact.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="中村建設">
+<meta property="og:title" content="ご相談・お問い合わせ | 中村建設">
+<meta property="og:description" content="ご相談・現地調査・お見積りは無料です。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="bg-canvas" aria-hidden="true"></div>
+<div class="bg-grain" aria-hidden="true"></div>
+
+<header class="header">
+  <a class="logo" href="index.html" aria-label="中村建設 トップへ"><span class="en">NAKAMURA</span><span class="ja">中村建設</span></a>
+  <nav class="nav" aria-label="メイン">
+    <a href="service.html">住まいづくり</a>
+    <a href="works.html">施工事例</a>
+    <a href="about.html">会社案内</a>
+    <a href="news.html">お知らせ</a>
+    <a class="btn btn--teal" href="contact.html" aria-current="page">ご相談・お問い合わせ</a>
+  </nav>
+  <!-- 要差替：電話番号 -->
+  <a class="tel" href="tel:0000000000"><small>お電話 8:00–18:00（日祝休）</small>0000-00-0000</a>
+  <button class="menu-btn js-menu" type="button" aria-expanded="false" aria-controls="drawer" aria-label="メニューを開く"><span></span><span></span></button>
+</header>
+<nav class="drawer" id="drawer" aria-label="メニュー" aria-hidden="true" inert>
+  <a href="index.html"><span class="en">Home</span><span class="ja">トップ</span></a>
+  <a href="service.html"><span class="en">Service</span><span class="ja">住まいづくり</span></a>
+  <a href="works.html"><span class="en">Works</span><span class="ja">施工事例</span></a>
+  <a href="about.html"><span class="en">Company</span><span class="ja">会社案内</span></a>
+  <a href="news.html"><span class="en">News</span><span class="ja">お知らせ</span></a>
+  <a class="btn btn--teal" href="contact.html">ご相談・お問い合わせ</a>
+</nav>
+
+<main>
+<section class="page-hero">
+  <div class="inner inner--narrow">
+    <p class="kicker reveal">CONTACT</p>
+    <p class="h-display reveal" lang="en">Let's talk.</p>
+    <h1 class="h3-ja reveal mt-s">ご相談・お問い合わせ</h1>
+    <p class="lead reveal mt-s">ご相談・現地調査・お見積りは無料です。「何から相談すればいいか分からない」という段階でも大丈夫です。2営業日以内に担当者からご連絡します。</p>
+    <ol class="breadcrumb"><li><a href="index.html">トップ</a></li><li>ご相談・お問い合わせ</li></ol>
+  </div>
+</section>
+
+<section style="padding-top:20px">
+  <div class="inner inner--narrow">
+    <div class="reveal" style="display:flex;flex-wrap:wrap;gap:16px 40px;align-items:baseline;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+      <p style="font-size:14px;letter-spacing:.1em">お急ぎの方はお電話で</p>
+      <!-- 要差替：電話番号 -->
+      <a href="tel:0000000000" style="font-family:var(--font-display);font-size:clamp(28px,3.4vw,40px);letter-spacing:.06em;line-height:1.2">0000-00-0000</a>
+      <p class="muted" style="font-size:13px">受付 8:00–18:00（日曜・祝日休）</p>
+    </div>
+
+    <!-- 要差替：data-endpoint に Formspree などの送信先URLを入れると実際に送信される。空のままはデモ動作（thanks.html へ移動するだけ） -->
+    <form class="form js-form mt-l" data-endpoint="" novalidate>
+      <div class="field reveal">
+        <fieldset>
+          <legend>ご相談の内容 <span class="opt">任意・複数可</span></legend>
+          <div class="checks">
+            <label><input type="checkbox" name="kind" value="新築・建て替え"> 新築・建て替え</label>
+            <label><input type="checkbox" name="kind" value="リフォーム"> リフォーム</label>
+            <label><input type="checkbox" name="kind" value="リノベーション・耐震"> リノベーション・耐震</label>
+            <label><input type="checkbox" name="kind" value="外壁・屋根"> 外壁・屋根</label>
+            <label><input type="checkbox" name="kind" value="修理・点検"> 修理・点検</label>
+            <label><input type="checkbox" name="kind" value="その他"> その他</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="field reveal">
+        <label for="name">お名前 <span class="req">必須</span></label>
+        <input id="name" name="name" type="text" autocomplete="name" required placeholder="例）中村 太郎">
+        <p class="err">お名前を入力してください。</p>
+      </div>
+      <div class="field reveal">
+        <label for="tel">電話番号 <span class="req">必須</span></label>
+        <input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required placeholder="例）090-0000-0000">
+        <p class="err">電話番号を入力してください。</p>
+      </div>
+      <div class="field reveal">
+        <label for="email">メールアドレス <span class="opt">任意</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="例）name@example.com">
+      </div>
+      <div class="field reveal">
+        <label for="address">工事予定地の住所 <span class="opt">任意</span></label>
+        <input id="address" name="address" type="text" autocomplete="street-address" placeholder="例）○○市○○町（町名まででも大丈夫です）">
+      </div>
+      <div class="field reveal">
+        <label for="contact-time">ご連絡のつきやすい時間帯 <span class="opt">任意</span></label>
+        <select id="contact-time" name="contact_time">
+          <option value="">指定なし</option>
+          <option>午前（8:00–12:00）</option>
+          <option>午後（12:00–15:00）</option>
+          <option>夕方（15:00–18:00）</option>
+        </select>
+      </div>
+      <div class="field reveal">
+        <label for="message">ご相談内容 <span class="req">必須</span></label>
+        <textarea id="message" name="message" required placeholder="例）築30年の家の浴室が寒く、ユニットバスへの交換を考えています。費用の目安を知りたいです。"></textarea>
+        <p class="err">ご相談内容を入力してください。</p>
+      </div>
+      <div class="field reveal" style="justify-items:center">
+        <label class="agree"><input type="checkbox" name="agree" required> <span><a href="#privacy" style="text-decoration:underline;text-underline-offset:3px">個人情報の取り扱い</a>に同意する</span></label>
+        <p class="err">同意のうえ送信してください。</p>
+      </div>
+      <p class="center reveal"><button class="btn btn--teal" type="submit">この内容で送信する</button></p>
+    </form>
+  </div>
+</section>
+
+<div class="hairline" aria-hidden="true"></div>
+
+<section id="privacy">
+  <div class="inner inner--narrow">
+    <p class="kicker reveal">PRIVACY</p>
+    <h2 class="h3-ja reveal">個人情報の取り扱いについて</h2>
+    <!-- 要差替：正式なプライバシーポリシーは専門家の確認を受けて差し替える -->
+    <div class="reveal mt-s muted" style="font-size:14.5px">
+      <p>中村建設（以下「当社」）は、お問い合わせフォーム等でお預かりした個人情報を、以下のとおり取り扱います。</p>
+      <ol style="list-style:decimal;padding-left:1.4em;margin-top:12px;display:grid;gap:8px">
+        <li>お預かりした個人情報は、ご相談への回答、現地調査・お見積り・工事に関するご連絡のためにのみ利用します。</li>
+        <li>法令に基づく場合を除き、ご本人の同意なく第三者に提供しません。</li>
+        <li>個人情報は適切に管理し、漏えい・紛失の防止に努めます。</li>
+        <li>ご本人からの開示・訂正・削除のご依頼には、本人確認のうえ速やかに対応します。</li>
+      </ol>
+      <p style="margin-top:12px">お問い合わせ窓口：中村建設 TEL 0000-00-0000（要差替）</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="inner">
+    <div>
+      <a class="logo" href="index.html"><span class="en">NAKAMURA</span><span class="ja">中村建設</span></a>
+      <!-- 要差替：住所・電話・許可番号 -->
+      <address>〒000-0000 ○○県○○市○○町1丁目2-3<br>TEL 0000-00-0000 ／ 8:00–18:00（日曜・祝日休）<br>建設業許可 ○○県知事許可（般-00）第000000号</address>
+    </div>
+    <nav class="fnav" aria-label="フッター">
+      <a href="index.html">トップ</a><a href="service.html">住まいづくり</a>
+      <a href="works.html">施工事例</a><a href="about.html">会社案内</a>
+      <a href="news.html">お知らせ</a><a href="contact.html">ご相談・お問い合わせ</a>
+      <a href="contact.html#privacy">個人情報の取り扱い</a>
+    </nav>
+  </div>
+  <div class="copy"><span>© 中村建設</span><span lang="en">From a line, a home.</span></div>
+</footer>
+
+<div class="cta-fixed">
+  <a href="tel:0000000000">電話する</a>
+  <a class="mail" href="#name">フォームへ</a>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#2f6b6a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="400" height="400" fill="#eef0ea" stroke="none"/>
+<path d="M262 140C200 150 120 150 40 140" stroke="#a5583a" stroke-dasharray="2 6"/>
+<path d="M262 120c0-24 50-24 50 0v40c0 24-50 24-50 0z" fill="#a5583a" fill-opacity=".12" stroke="#a5583a"/>
+<circle cx="287" cy="140" r="10" stroke="#a5583a"/>
+<path d="M312 140h18c10 0 10 14 0 14h-6"/>
+<path d="M70 250l170-40 20 50-170 40z" fill="#ffffff" fill-opacity=".6"/>
+<path d="M150 232l40 60" stroke="#a5583a" stroke-width="2"/>
+<path d="M160 228l30-6 14 34"/>
+<path d="M60 330h290" stroke-opacity=".4"/>
+<path d="M90 90h120M90 90v40M210 90v40M90 110h120" stroke-opacity=".6"/>
+<path d="M102 90v-8M126 90v-6M150 90v-8M174 90v-6M198 90v-8" stroke-opacity=".6"/>
+<text x="90" y="64" font-family="Georgia,serif" font-size="11" letter-spacing="2" fill="#2f6b6a" stroke="none">SUMITSUBO / KANNA</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="#2f6b6a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="400" height="300" fill="#eef0ea" stroke="none"/>
+<ellipse cx="200" cy="248" rx="190" ry="14" fill="#2f6b6a" fill-opacity=".07" stroke="none"/>
+<path d="M90 246V140l70-56 70 56v106z" fill="#ffffff" fill-opacity=".55"/>
+<path d="M78 150l82-66 82 66"/>
+<path d="M230 246v-70h80v70" stroke-dasharray="5 6" stroke="#a5583a"/>
+<path d="M222 182l48-34 48 34" stroke-dasharray="5 6" stroke="#a5583a"/>
+<rect x="142" y="190" width="36" height="56"/>
+<rect x="108" y="150" width="34" height="28"/><path d="M125 150v28M108 164h34"/>
+<rect x="178" y="150" width="34" height="28"/><path d="M195 150v28M178 164h34"/>
+<rect x="255" y="196" width="30" height="24" stroke="#a5583a" stroke-dasharray="5 6"/>
+<path d="M340 246v-40"/><circle cx="340" cy="190" r="22" fill="#2f6b6a" fill-opacity=".1"/>
+<path d="M40 246h330"/>
+<text x="270" y="140" font-family="Georgia,serif" font-size="11" letter-spacing="2" fill="#a5583a" stroke="none">+1 ROOM</text>
+</svg>

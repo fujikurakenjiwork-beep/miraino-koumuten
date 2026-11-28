@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 要差替：仮データの間は検索結果に出さない。実データに差し替えたらこの行を削除 -->
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<title>中村建設 | 一本の線から、家族の暮らしを建てる。注文住宅・リフォーム</title>
+<meta name="description" content="中村建設は、地域で注文住宅・リフォーム・リノベーションを手がける工務店です。家族が増えたとき、親の家を受け継ぐとき。暮らしが変わるその時に、ご相談から設計・施工・アフター点検まで一貫してお応えします。">
+<!-- 独自ドメインに移すときは canonical / og:url / JSON-LD の URL を差し替える -->
+<link rel="canonical" href="https://fujikurakenjiwork-beep.github.io/nakamura-kensetsu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="中村建設">
+<meta property="og:title" content="中村建設 | 一本の線から、家族の暮らしを建てる。">
+<meta property="og:description" content="注文住宅・リフォーム・リノベーション。ご相談から設計・施工・アフター点検まで一貫対応。">
+<meta property="og:url" content="https://fujikurakenjiwork-beep.github.io/nakamura-kensetsu/">
+<!-- 要差替：OGP画像（1200×630 の JPG/PNG）を用意して og:image を追加 -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<!-- 要差替：住所・電話・URL はサンプル値 -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"GeneralContractor","name":"中村建設","url":"https://fujikurakenjiwork-beep.github.io/nakamura-kensetsu/","logo":"https://fujikurakenjiwork-beep.github.io/nakamura-kensetsu/favicon.svg","description":"注文住宅・リフォーム・リノベーションの工務店","address":{"@type":"PostalAddress","postalCode":"000-0000","addressRegion":"○○県","addressLocality":"○○市","streetAddress":"○○町1丁目2-3","addressCountry":"JP"},"telephone":"0000-00-0000","openingHours":"Mo-Sa 08:00-18:00","areaServed":"○○市および近隣エリア"}
+</script>
+</head>
+<body>
+<div class="bg-canvas" aria-hidden="true"></div>
+<div class="bg-grain" aria-hidden="true"></div>
+
+<!-- 0. ローディング：墨出しの線が引かれ、社名が立ち上がる -->
+<div id="loading" aria-hidden="true">
+  <div class="stack">
+    <div class="word js-split">NAKAMURA</div>
+    <div class="chalk"></div>
+  </div>
+</div>
+
+<!-- 1. ヘッダー -->
+<header class="header">
+  <a class="logo" href="index.html" aria-label="中村建設 トップへ"><span class="en">NAKAMURA</span><span class="ja">中村建設</span></a>
+  <nav class="nav" aria-label="メイン">
+    <a href="service.html">住まいづくり</a>
+    <a href="works.html">施工事例</a>
+    <a href="about.html">会社案内</a>
+    <a href="news.html">お知らせ</a>
+    <a class="btn btn--teal" href="contact.html">ご相談・お問い合わせ</a>
+  </nav>
+  <!-- 要差替：電話番号 -->
+  <a class="tel" href="tel:0000000000"><small>お電話 8:00–18:00（日祝休）</small>0000-00-0000</a>
+  <button class="menu-btn js-menu" type="button" aria-expanded="false" aria-controls="drawer" aria-label="メニューを開く"><span></span><span></span></button>
+</header>
+<nav class="drawer" id="drawer" aria-label="メニュー" aria-hidden="true" inert>
+  <a href="index.html"><span class="en">Home</span><span class="ja">トップ</span></a>
+  <a href="service.html"><span class="en">Service</span><span class="ja">住まいづくり</span></a>
+  <a href="works.html"><span class="en">Works</span><span class="ja">施工事例</span></a>
+  <a href="about.html"><span class="en">Company</span><span class="ja">会社案内</span></a>
+  <a href="news.html"><span class="en">News</span><span class="ja">お知らせ</span></a>
+  <a class="btn btn--teal" href="contact.html">ご相談・お問い合わせ</a>
+</nav>
+
+<main>
+<!-- 2. KV：h1 は理念。キー演出＝家の線画が描かれていく（ページで唯一の看板演出） -->
+<section class="kv">
+  <div class="inner">
+    <div>
+      <p class="kicker reveal">HOME &amp; RENOVATION</p>
+      <p class="h-display reveal" lang="en">From a line,<br>a home.</p>
+      <h1 class="reveal">一本の線から、<br>家族の暮らしを建てる。</h1>
+      <p class="lead reveal">ご家族の話を聞きながら、図面に最初の一本を引く。<br>中村建設は、その一本から完成後の点検まで、同じ顔ぶれでお付き合いする住まいの工務店です。</p>
+      <div class="actions reveal">
+        <a class="btn btn--teal" href="contact.html">住まいの相談をする</a>
+        <a class="btn" href="works.html">施工事例を見る</a>
+      </div>
+    </div>
+    <div class="kv-draw js-draw" aria-hidden="true">
+      <svg viewBox="30 110 560 390">
+        <path class="wash" d="M150 420V250l150-118 150 118v170z" fill="#2f6b6a" fill-opacity=".07"/>
+        <path class="wash" d="M330 420V330h60v90z" fill="#a5583a" fill-opacity=".12"/>
+        <!-- 地面・基礎 -->
+        <path class="ln" style="--d:0" d="M40 420h520"/>
+        <path class="ln ln--thin" style="--d:200" d="M70 438h460"/>
+        <!-- 壁 -->
+        <path class="ln" style="--d:250" d="M150 420V250M450 250v170"/>
+        <!-- 屋根 -->
+        <path class="ln" style="--d:500" d="M120 274l180-142 180 142"/>
+        <path class="ln ln--thin" style="--d:700" d="M150 250h300"/>
+        <!-- 煙突 -->
+        <path class="ln" style="--d:800" d="M380 192v-48h28v70"/>
+        <!-- 窓 -->
+        <path class="ln" style="--d:900" d="M190 290h80v60h-80zM230 290v60M190 320h80"/>
+        <path class="ln" style="--d:1000" d="M276 214a24 24 0 1 0 48 0a24 24 0 1 0-48 0M300 190v48M276 214h48"/>
+        <!-- 玄関（赤茶） -->
+        <path class="ln ln--clay" style="--d:1100" d="M330 420V330h60v90"/>
+        <path class="ln ln--clay ln--thin" style="--d:1250" d="M378 378v6"/>
+        <!-- 木 -->
+        <path class="ln" style="--d:1200" d="M520 420v-70"/>
+        <path class="ln" style="--d:1300" d="M520 350c-34 0-40-60 0-80c40 20 34 80 0 80z"/>
+        <!-- 寸法線（図面の名残り） -->
+        <path class="ln ln--thin ln--clay" style="--d:1400" d="M150 462h300M150 454v16M450 454v16"/>
+        <path class="ln ln--thin ln--clay" style="--d:1500" d="M100 420V132M92 420h16M92 132h16"/>
+        <text class="dim" x="262" y="486">W 9,100</text>
+        <text class="dim" x="62" y="280" transform="rotate(-90 70 276)">H 7,200</text>
+      </svg>
+    </div>
+  </div>
+  <p class="kv-scroll" aria-hidden="true">SCROLL</p>
+</section>
+
+<!-- 3. コンセプト：ブランドの動詞「描いて、建てる」 -->
+<section id="concept">
+  <div class="inner split">
+    <div>
+      <p class="kicker reveal">CONCEPT</p>
+      <h2 class="h2 reveal" lang="en">Draw, then build.</h2>
+      <p class="h-sub reveal">描いて、建てる。</p>
+    </div>
+    <div>
+      <p class="h3-ja reveal">「どんな家がいいか、まだ分からない」<br>そこから始めて大丈夫です。</p>
+      <p class="lead reveal mt-s">朝はだれが一番に起きるのか。洗濯物はどこに干すのか。週末はどう過ごすのか。私たちは間取りの話より先に、ご家族の一日の話をうかがいます。その話を一本ずつ線にして、図面にして、現場で形にする。描く人と建てる人が同じ会社にいるから、思い描いた暮らしが途中でずれません。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 住まいづくり：見出しは「サービス名」ではなく「暮らしのシーン」 -->
+<section id="service">
+  <div class="inner">
+    <div class="sec-head">
+      <div>
+        <p class="kicker reveal">SERVICE</p>
+        <h2 class="h2 reveal" lang="en">When life changes.</h2>
+        <p class="h-sub reveal">暮らしが変わる、その時に。</p>
+      </div>
+      <a class="link-more reveal" href="service.html">住まいづくりの詳細</a>
+    </div>
+    <div class="grid stagger">
+      <a class="scene" href="service.html#new" style="--i:0">
+        <div class="img img--mask"><img src="assets/img/scene-family.svg" alt="家と、点線で描かれた増築部分の線画" width="400" height="300" loading="lazy"></div>
+        <p class="tag">注文住宅・増築</p>
+        <h3>家族がひとり、増えたとき。</h3>
+        <p>子ども部屋が必要になった、親と暮らすことになった。これからの10年、20年を見すえて間取りを描きます。</p>
+      </a>
+      <a class="scene" href="service.html#water" style="--i:1">
+        <div class="img img--mask"><img src="assets/img/scene-kitchen.svg" alt="ペンダントライトのあるキッチンの線画" width="400" height="300" loading="lazy"></div>
+        <p class="tag">キッチン・水まわり</p>
+        <h3>台所に立つ時間が、長くなったとき。</h3>
+        <p>動線、収納、手元の明るさ。毎日立つ場所だから、使う人の背丈と癖に合わせて整えます。</p>
+      </a>
+      <a class="scene" href="service.html#barrierfree" style="--i:2">
+        <div class="img img--mask"><img src="assets/img/scene-stairs.svg" alt="手すりの付いた階段の線画" width="400" height="300" loading="lazy"></div>
+        <p class="tag">バリアフリー</p>
+        <h3>階段が、少しこわくなってきたとき。</h3>
+        <p>手すり一本、段差ひとつから。介護保険の住宅改修のご相談にも対応します。</p>
+      </a>
+      <a class="scene" href="service.html#insulation" style="--i:0">
+        <div class="img img--mask"><img src="assets/img/scene-window.svg" alt="二重窓から光が差し込む床の線画" width="400" height="300" loading="lazy"></div>
+        <p class="tag">断熱・窓</p>
+        <h3>冬の朝、床の冷たさが気になったとき。</h3>
+        <p>窓の交換や床下・天井の断熱で、暖房に頼りすぎない家に。補助金の活用もご案内します。</p>
+      </a>
+      <a class="scene" href="service.html#renovation" style="--i:1">
+        <div class="img img--mask"><img src="assets/img/scene-renovation.svg" alt="瓦屋根の家に耐震補強の筋交いを描いた線画" width="400" height="300" loading="lazy"></div>
+        <p class="tag">リノベーション・耐震</p>
+        <h3>親から受け継いだ家を、もう一度。</h3>
+        <p>柱や梁を活かしながら、今の暮らしと今の耐震基準に合わせて生まれ変わらせます。</p>
+      </a>
+      <a class="scene" href="service.html#exterior" style="--i:2">
+        <div class="img img--mask"><img src="assets/img/scene-exterior.svg" alt="足場の掛かった家と外壁の色見本の線画" width="400" height="300" loading="lazy"></div>
+        <p class="tag">外壁・屋根</p>
+        <h3>外壁の色あせが、目に入りはじめたとき。</h3>
+        <p>塗り替えの前に、まず点検から。雨もりの芽を早めに見つけて、家の寿命を延ばします。</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- フルブリード：街並み。上下はページ地へフェード -->
+<div class="bleed bleed--to-dark" aria-hidden="true"><img class="js-parallax" src="assets/img/town.svg" alt="" width="1600" height="500" loading="lazy"></div>
+
+<!-- 5. 数字：出典を添える -->
+<section class="section-dark" id="numbers">
+  <div class="inner">
+    <p class="kicker reveal">NUMBERS</p>
+    <h2 class="h2 reveal" lang="en">Built here, for years.</h2>
+    <p class="h-sub reveal">この町で、積み重ねてきたもの。</p>
+    <!-- 要差替：実績数字はすべてサンプル値 -->
+    <div class="stats stagger mt-m">
+      <div class="stat" style="--i:0"><div><span class="num js-count-up" data-to="40">0</span><span class="unit">年</span></div><div class="label">地域での家づくり</div></div>
+      <div class="stat" style="--i:1"><div><span class="num js-count-up" data-to="1200">0</span><span class="unit">件</span></div><div class="label">新築・リフォームの施工実績</div></div>
+      <div class="stat" style="--i:2"><div><span class="num js-count-up" data-to="62">0</span><span class="unit">%</span></div><div class="label">ご紹介・リピートでのご依頼</div></div>
+    </div>
+    <p class="note">※数値はサンプルです（要差替：例「2025年12月時点・自社調べ」のように時点と出典を記載）</p>
+  </div>
+</section>
+
+<!-- 6. 施工事例ピックアップ -->
+<section id="works">
+  <div class="inner">
+    <div class="sec-head">
+      <div>
+        <p class="kicker reveal">WORKS</p>
+        <h2 class="h2 reveal" lang="en">Homes we've built.</h2>
+        <p class="h-sub reveal">ご家族と描いた、住まいの記録。</p>
+      </div>
+      <a class="link-more reveal" href="works.html">施工事例をすべて見る</a>
+    </div>
+    <!-- 要差替：施工事例は架空のサンプル。実案件の写真と内容に置き換える -->
+    <div class="grid stagger">
+      <a class="scene" href="works.html" style="--i:0">
+        <div class="img img--mask"><img src="assets/img/scene-family.svg" alt="" width="400" height="300" loading="lazy"></div>
+        <p class="tag">新築｜○○市 S様邸</p>
+        <h3>庭の見えるリビングで、三世代が集まる家</h3>
+      </a>
+      <a class="scene" href="works.html" style="--i:1">
+        <div class="img img--mask"><img src="assets/img/scene-kitchen.svg" alt="" width="400" height="300" loading="lazy"></div>
+        <p class="tag">リフォーム｜○○市 K様邸</p>
+        <h3>壁付けからアイランドへ。会話が増えた台所</h3>
+      </a>
+      <a class="scene" href="works.html" style="--i:2">
+        <div class="img img--mask"><img src="assets/img/scene-renovation.svg" alt="" width="400" height="300" loading="lazy"></div>
+        <p class="tag">リノベーション｜○○町 T様邸</p>
+        <h3>築45年の実家を、耐震補強して二人の住まいに</h3>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="hairline" aria-hidden="true"></div>
+
+<!-- 7. 人の声 -->
+<section id="story">
+  <div class="inner split">
+    <div class="img img--mask reveal" style="aspect-ratio:1"><img src="assets/img/craft-tools.svg" alt="墨つぼと鉋（かんな）の線画" width="400" height="400" loading="lazy"></div>
+    <div>
+      <p class="kicker reveal">PEOPLE</p>
+      <h2 class="h2 reveal" lang="en">Hands that remember.</h2>
+      <p class="h-sub reveal">建てた家のことは、ずっと覚えている。</p>
+      <!-- 要差替：実在スタッフの声・氏名に置き換える -->
+      <div class="voice mt-m reveal">
+        <span class="mark" aria-hidden="true">“</span>
+        <div>
+          <blockquote>引き渡しの日がゴールだと思ったことはありません。十年後に「ここの棚、まだ使いやすいよ」と言ってもらえるかどうか。そのために、見えなくなる場所ほど丁寧にやります。</blockquote>
+          <cite>大工 ○○ ○○（要差替）／ 現場歴25年</cite>
+        </div>
+      </div>
+      <p class="mt-m reveal"><a class="link-more" href="about.html">中村建設について</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. お知らせ -->
+<section id="news">
+  <div class="inner inner--narrow">
+    <div class="sec-head">
+      <div>
+        <p class="kicker reveal">NEWS</p>
+        <h2 class="h2 reveal" lang="en">News</h2>
+      </div>
+      <a class="link-more reveal" href="news.html">お知らせ一覧</a>
+    </div>
+    <!-- 要差替：お知らせはサンプル -->
+    <ul class="news stagger">
+      <li style="--i:0"><a href="news.html#n20261120"><time datetime="2026-11-20">2026.11.20</time><span class="cat">イベント</span><span>12月の「住まいの無料相談会」の日程を掲載しました</span></a></li>
+      <li style="--i:1"><a href="news.html#n20261105"><time datetime="2026-11-05">2026.11.05</time><span class="cat">施工事例</span><span>○○市 K様邸のキッチンリフォームを追加しました</span></a></li>
+      <li style="--i:2"><a href="news.html#n20261015"><time datetime="2026-10-15">2026.10.15</time><span class="cat">お知らせ</span><span>年末年始の営業日についてのご案内</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 9. CTA -->
+<section class="section-dark cta-band cta-band--end" id="contact">
+  <div class="inner">
+    <p class="kicker reveal" style="justify-content:center">CONTACT</p>
+    <h2 class="h2 reveal" lang="en">Let's draw the first line.</h2>
+    <p class="h-sub reveal">まずは、今の住まいのお悩みを聞かせてください。</p>
+    <p class="lead reveal" style="margin:32px auto 0">ご相談・現地調査・お見積りは無料です。「まだ具体的じゃない」段階でも、お気軽にどうぞ。</p>
+    <div class="contact-ways reveal">
+      <!-- 要差替：電話番号 -->
+      <a class="tel-big" href="tel:0000000000"><small>お電話（8:00–18:00／日祝休）</small>0000-00-0000</a>
+      <a class="btn btn--teal" href="contact.html">フォームで相談する</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer footer--dark">
+  <div class="inner">
+    <div>
+      <a class="logo" href="index.html"><span class="en">NAKAMURA</span><span class="ja">中村建設</span></a>
+      <!-- 要差替：住所・電話・許可番号 -->
+      <address>〒000-0000 ○○県○○市○○町1丁目2-3<br>TEL 0000-00-0000 ／ 8:00–18:00（日曜・祝日休）<br>建設業許可 ○○県知事許可（般-00）第000000号</address>
+    </div>
+    <nav class="fnav" aria-label="フッター">
+      <a href="index.html">トップ</a><a href="service.html">住まいづくり</a>
+      <a href="works.html">施工事例</a><a href="about.html">会社案内</a>
+      <a href="news.html">お知らせ</a><a href="contact.html">ご相談・お問い合わせ</a>
+      <a href="contact.html#privacy">個人情報の取り扱い</a>
+    </nav>
+  </div>
+  <div class="copy"><span>© 中村建設</span><span lang="en">From a line, a home.</span></div>
+</footer>
+
+<div class="cta-fixed">
+  <a href="tel:0000000000">電話する</a>
+  <a class="mail" href="contact.html">相談フォーム</a>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
