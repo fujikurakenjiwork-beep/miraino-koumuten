@@ -6,7 +6,7 @@ MIRAI ASSIST の業界別モデルサイトで、社名「ミライノ工務店�
 ## 手元で見る
 
 ```powershell
-python -m http.server 3135 --directory C:\Projects\nakamura-kensetsu
+python -m http.server 3135 --directory C:\Projects\miraino-koumuten
 ```
 
 ブラウザで http://localhost:3135/ を開きます。
@@ -64,4 +64,4 @@ python -m http.server 3135 --directory C:\Projects\nakamura-kensetsu
 | 住まいづくり冒頭 | Sayless studios | photo-1769736438943-3c57cbd02c22 |
 | 会社案内 冒頭 / 代表あいさつ | 5010 / Paul Trienekens | photo-1759310707083-997d19da3fe8 / photo-1561297331-a9c00b9c2c44 |
 
-撮影者名は `C:/Projects/nakamura-kensetsu-renewal-demo/docs/IMAGE_SOURCES.md` の記録によります。
+撮影者名は Unsplash の各写真ページの表記によります。
