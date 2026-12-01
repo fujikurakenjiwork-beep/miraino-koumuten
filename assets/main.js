@@ -1,4 +1,4 @@
-/* 中村建設 共通スクリプト — 演出は js- クラス / data-* 属性で宣言的に指定する */
+/* ミライノ工務店 共通スクリプト — 演出は js- クラス / data-* 属性で宣言的に指定する */
 (function(){
   'use strict';
   var doc = document.documentElement;
