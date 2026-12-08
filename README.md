@@ -1,45 +1,19 @@
-# ミライノ工務店 コーポレートサイト（業界別モデルサイト）
+# ミライノ工務店（業界別モデルサイト）— 移転の案内
 
-住宅・リフォーム中心の工務店向けの静的サイトです（HTML/CSS/JS のみ。ビルド不要）。
-MIRAI ASSIST の業界別モデルサイトで、社名「ミライノ工務店」は架空です（2026-12-01、実在企業との重複を避けるため「中村建設」から変更）。
+このリポジトリで公開していたモデルサイトは、2026-12-09 に MIRAI ASSIST のサイトの中へ移しました。
 
-## 手元で見る
+- 新しい場所: https://miraiassist2002.com/demo/construction/
+- 制作事例: https://miraiassist2002.com/works/home-builder-corporate/
+- サイトの本体: リポジトリ `MiraiAssist-LP` の `public/demo/construction/`
 
-```powershell
-python -m http.server 3135 --directory C:\Projects\miraino-koumuten
-```
+いまの GitHub Pages（https://fujikurakenjiwork-beep.github.io/miraino-koumuten/）は、移転の案内ページだけを置いています。
 
-ブラウザで http://localhost:3135/ を開きます。
+- 元の各ページ（`index.html`・`about.html` など）は、移転先の同じページへ案内し、5 秒後に自動で移動する
+- `404.html` は、ないページを開いたときの案内
+- すべて `noindex`（検索エンジンに登録しない）
 
-## ページ構成
-
-| ファイル | 内容 |
-|---|---|
-| index.html | トップ（線画のKV・暮らしのシーン6つ・実績数字・施工事例・人の声・お知らせ） |
-| service.html | 住まいづくり（6つのシーン／流れ／よくあるご質問） |
-| works.html | 施工事例（種類で絞り込み） |
-| about.html | 会社案内（代表あいさつ／3つの約束／会社概要／沿革／アクセス） |
-| news.html | お知らせ一覧 |
-| contact.html | ご相談フォーム＋個人情報の取り扱い |
-| thanks.html | 送信完了 |
-| assets/style.css, assets/main.js | 全ページ共通 |
-
-## 公開前に差し替えるもの（ソース内の「要差替」コメント）
-
-- 正式社名（株式会社／有限会社など）・代表者名・住所・電話番号・営業時間・定休日
-- 建設業許可番号・建築士事務所登録番号・有資格者数・施工エリア
-- 実績数字（40年／1,200件／62%）と、その時点・出典
-- 施工事例6件（現在は架空のサンプル）と写真（今はイメージ写真）
-- 代表あいさつ・大工さんの声
-- 価格の目安・アフター点検の時期・工期の目安
-- お知らせ3件・沿革
-- Googleマップの埋め込み（about.html）
-- フォームの送信先：contact.html の `data-endpoint` に Formspree 等のURLを入れる（空のままは送信されず thanks.html に移るだけ）
-- 検索除外：各ページの `<meta name="robots" content="noindex">`（モデルサイトのため外さない）
-- OGP画像（1200×630）。独自ドメインに移すときは canonical / og:url / JSON-LD の URL
-- 個人情報の取り扱いの文面（専門家の確認を推奨）
-
-## 写真について（すべてイメージ）
+移す前のサイトのファイルは、git の履歴（コミット `ad2cc60` まで）に残っています。
+## 写真の出典（移転先の /demo/construction/ でも同じ写真を使っている）
 
 - 写真はすべて **Unsplash** の無料写真（Unsplash License：商用可・クレジット任意）を `images.unsplash.com` から直接読み込んでいます。
 - 実在企業のサイトの写真・文章は使っていません。
