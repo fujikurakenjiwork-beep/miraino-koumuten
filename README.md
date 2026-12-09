@@ -1,19 +1,15 @@
-# ミライノ工務店（業界別モデルサイト）— 移転の案内
+# ミライノ工務店（業界別モデルサイト）— 公開終了の案内
 
-このリポジトリで公開していたモデルサイトは、2026-12-09 に MIRAI ASSIST のサイトの中へ移しました。
+このリポジトリで公開していたモデルサイトは、2026-12-09 に MIRAI ASSIST のサイト（`/demo/construction/`）へ移したあと、同じ日に公開を終了しました。移転先と制作事例のページも削除しています。
 
-- 新しい場所: https://miraiassist2002.com/demo/construction/
-- 制作事例: https://miraiassist2002.com/works/home-builder-corporate/
-- サイトの本体: リポジトリ `MiraiAssist-LP` の `public/demo/construction/`
+いまの GitHub Pages（https://fujikurakenjiwork-beep.github.io/miraino-koumuten/）は、公開終了の案内ページだけを置いています。
 
-いまの GitHub Pages（https://fujikurakenjiwork-beep.github.io/miraino-koumuten/）は、移転の案内ページだけを置いています。
-
-- 元の各ページ（`index.html`・`about.html` など）は、移転先の同じページへ案内し、5 秒後に自動で移動する
-- `404.html` は、ないページを開いたときの案内
+- 元の各ページ（`index.html`・`about.html` など）と `404.html` は、どれも「公開を終了しました」と表示し、5 秒後に MIRAI ASSIST のトップページ（https://miraiassist2002.com/）へ自動で移動する
 - すべて `noindex`（検索エンジンに登録しない）
 
-移す前のサイトのファイルは、git の履歴（コミット `ad2cc60` まで）に残っています。
-## 写真の出典（移転先の /demo/construction/ でも同じ写真を使っている）
+公開していたサイトのファイルは、git の履歴（コミット `ad2cc60` まで）に残っています。移転先に置いていた版は、リポジトリ `MiraiAssist-LP` の git の履歴に残っています。
+
+## 写真の出典（公開していたときのもの）
 
 - 写真はすべて **Unsplash** の無料写真（Unsplash License：商用可・クレジット任意）を `images.unsplash.com` から直接読み込んでいます。
 - 実在企業のサイトの写真・文章は使っていません。
